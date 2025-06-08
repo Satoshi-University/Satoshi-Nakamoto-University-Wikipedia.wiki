@@ -1,1 +1,1 @@
-Welcome to the Satoshi-Nakamoto-University-Wikipedia wiki!
+[入门文章](https://github.com/Satoshi-University/Satoshi-Nakamoto-University-Wikipedia/wiki/%E5%85%A5%E9%97%A8%E6%96%87%E7%AB%A0)
